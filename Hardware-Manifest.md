@@ -12,4 +12,4 @@ This is a list of hardware modules that _razmq_ will be monitoring and controlli
 | ADXL345 i2c Accelerometer | SDA=2, SCL=3 |        https://www.amazon.com/gp/product/B00L9O7NRE/ref=oh_aui_detailpage_o08_s00?ie=UTF8&psc=1   |
 | PCF8591 i2c A/D Converter | SDA=2, SCL=3 | https://www.amazon.com/gp/product/B00BXX4UWC/ref=oh_aui_detailpage_o09_s00?ie=UTF8&psc=1    |
 | DRV8835 Dual Motor Driver | AIN1=17, AIN2=27, BIN1=22, BIN2=23 | https://www.pololu.com/product/2135|  
-| Official Rapberry Pi Touch Screen | N/A | https://www.sparkfun.com/products/13733 **Note**: Requires its own Raspberry Pi 3  |
+| Official Rapberry Pi Touch Screen | N/A | https://www.sparkfun.com/products/13733  **Note**: Requires its own Raspberry Pi 3  |
