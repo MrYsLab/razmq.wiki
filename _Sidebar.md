@@ -1,1 +1,1 @@
-Hardware Manifest
+[Hardware Manifest](https://github.com/MrYsLab/razmq/wiki/Hardware-Manifest)
