@@ -2,7 +2,8 @@ The [Raspbian image](https://www.raspberrypi.org/downloads/raspbian/) used in th
 The version of Python used for this project is Python 3.4.2 or greater. 3.4.2 is the version included with the Jessie 2016-05-27 image.
 
 This project requires the installation of some additional software as listed below.  
- 
+
+If you are not going to use a touch screen, you may install Kivy on your PC by following the instructions on the [Kivy site](https://kivy.org/docs/gettingstarted/installation.html).
   
 | Python Module | Pi3 Controller | Installation Instructions |
 |--------|------------|------------|
