@@ -8,7 +8,7 @@ This project requires the installation of some additional software as listed bel
 |--------|------------|------------|
 | ZeroMQ| Robot |https://github.com/MrYsLab/razmq/wiki/ZeroMQ-Installation-Instructions | 
 | Message Pack | Robot |sudo pip3 install u-msgpack-python |
-| pigpio (Version 55 or greater) | Robot |Follow These Instructions: http://abyz.co.uk/rpi/pigpio/download.html |
+| pigpio (Version 55 or greater) | Robot |http://abyz.co.uk/rpi/pigpio/download.html |
 | python-lunch process launcher | Robot | sudo apt-get install python-lunch |
-| Kivy | Touch Screen | Follow these instructions: https://github.com/MrYsLab/razmq/wiki/Building-Kivy-For-Python-3 |
+| Kivy | Touch Screen | https://github.com/MrYsLab/razmq/wiki/Building-Kivy-For-Python-3 |
 
