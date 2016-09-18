@@ -1,5 +1,8 @@
 This is a list of hardware modules that _razmq_ will be monitoring and controlling using a [Raspberry Pi 3](https://www.sparkfun.com/products/13825) as the main controller.
 
+Note:  
+This project, as built, will be using 3 Raspberry Pi 3 boards. Only the robot controller is required, but the two additional boards are optional. If you are **_not_** going to be using a Raspberry Pi Multi-Touch display, you may use your PC instead. The third Raspberry Pi 3 will be used as a wireless access point to create a private wireless network. This can be useful in a classroom or demo setting where gaining access to WiFi is difficult.
+
 | Device | RPi BCM GPIO # | Reference Link |
 |--------|------------|---|
 | Push Button Switch        | 9 | https://www.sparkfun.com/products/97  |
