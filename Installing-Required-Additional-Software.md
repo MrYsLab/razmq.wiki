@@ -9,7 +9,7 @@ If you are not going to use a touch screen, you may install Kivy on your PC by f
 |--------|------------|------------|
 | ZeroMQ| Robot |https://github.com/MrYsLab/razmq/wiki/ZeroMQ-Installation-Instructions | 
 | Message Pack | Robot |sudo pip3 install u-msgpack-python |
-| pigpio (Version 55 or greater) | Robot |http://abyz.co.uk/rpi/pigpio/download.html |
+| pigpio (Version 56 or greater) | Robot |http://abyz.co.uk/rpi/pigpio/download.html |
 | python-lunch process launcher | Robot | sudo apt-get install python-lunch |
 | Kivy | Touch Screen | https://github.com/MrYsLab/razmq/wiki/Building-Kivy-For-Python-3 |
 
