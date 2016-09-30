@@ -1,4 +1,4 @@
-The [Raspbian image](https://www.raspberrypi.org/downloads/raspbian/) used in this project is Jessie 2016-05-27. 
+The [Raspbian image](https://www.raspberrypi.org/downloads/raspbian/) used in this project is RASPBIAN JESSIE WITH PIXEL dated 2016-09-23. 
 The version of Python used for this project is Python 3.4.2 or greater. 3.4.2 is the version included with the RASPBIAN JESSIE WITH PIXEL dated 2016-09-23 image.
 
 This project requires the installation of some additional software as listed below.  
