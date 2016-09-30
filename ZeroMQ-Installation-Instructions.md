@@ -22,3 +22,4 @@ Here are the steps necessary to build and install ZeroMQ.
 1. sudo make install
 1. sudo ldconfig
 1. reboot
+1. sudo pip3 install pyzmq
