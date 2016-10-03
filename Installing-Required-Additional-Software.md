@@ -1,7 +1,7 @@
 The [Raspbian image](https://www.raspberrypi.org/downloads/raspbian/) used in this project is RASPBIAN JESSIE WITH PIXEL dated 2016-09-23. 
 The version of Python used for this project is Python 3.4.2 or greater. 3.4.2 is the version included with the RASPBIAN JESSIE WITH PIXEL dated 2016-09-23 image.
 
-Make sure that you enable i2c support in raspbian configuration
+Make sure that you enable i2c support in the raspbian configuration
 
 ![](https://github.com/MrYsLab/razmq/blob/master/documentation/images/raspiconfig1.png)
 
