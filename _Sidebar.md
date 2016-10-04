@@ -2,3 +2,4 @@
 [Hardware Manifest](https://github.com/MrYsLab/razmq/wiki/Hardware-Manifest)  
 [Required Additional Software](Installing Required Additional Software)
 [Installing razmq](https://github.com/MrYsLab/razmq/wiki/Installing-razmq-On-The-Raspberry-Pi)
+[Running raqmz](https://github.com/MrYsLab/razmq/wiki/Running-razmq)
