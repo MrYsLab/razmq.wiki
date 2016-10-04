@@ -18,4 +18,5 @@ If you are not going to use a touch screen, you may install Kivy on your PC by f
 | pigpio (Version 56 or greater) | Robot |http://abyz.co.uk/rpi/pigpio/download.html |
 | python-lunch process launcher | Robot | sudo apt-get install python-lunch |
 | Kivy | Touch Screen | https://github.com/MrYsLab/razmq/wiki/Building-Kivy-For-Python-3 |
+| Kivy | For Desktop (make sure to install for Python 3) | https://kivy.org/#download |
 
