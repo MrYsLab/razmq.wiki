@@ -1,5 +1,6 @@
 [Home](https://github.com/MrYsLab/razmq/wiki)  
 [Hardware Manifest](https://github.com/MrYsLab/razmq/wiki/Hardware-Manifest)  
+[ZeroMQ Installation Instructions](https://github.com/MrYsLab/razmq/wiki/ZeroMQ-Installation-Instructions)  
 [Required Additional Software](https://github.com/MrYsLab/razmq/wiki/Installing-Required-Additional-Software)  
 [Installing razmq](https://github.com/MrYsLab/razmq/wiki/Installing-razmq-On-The-Raspberry-Pi)  
 [Running raqmz](https://github.com/MrYsLab/razmq/wiki/Running-razmq)  
