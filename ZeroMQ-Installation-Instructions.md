@@ -7,8 +7,8 @@ Here are the steps necessary to build and install ZeroMQ.
 1. mkdir build
 1. cd build/
 1. wget https://download.libsodium.org/libsodium/releases/libsodium-1.0.12.tar.gz
-1. tar -zxvf libsodium-1.0.11.tar.gz
-1. cd libsodium-1.0.11/
+1. tar -zxvf libsodium-1.0.12.tar.gz
+1. cd libsodium-1.0.12/
 1. ./configure
 1. make
 1. sudo make install
